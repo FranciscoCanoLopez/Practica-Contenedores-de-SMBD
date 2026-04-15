@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\volub\\source\\repos\\StoreMVC3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{772E2F56-DCA5-7CC2-7EA4-80F904D8461A}|StoreMVC3\\StoreMVC3.csproj|c:\\users\\volub\\source\\repos\\storemvc3\\storemvc3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{772E2F56-DCA5-7CC2-7EA4-80F904D8461A}|StoreMVC3\\StoreMVC3.csproj|solutionrelative:storemvc3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{772E2F56-DCA5-7CC2-7EA4-80F904D8461A}|StoreMVC3\\StoreMVC3.csproj|c:\\users\\volub\\source\\repos\\storemvc3\\storemvc3\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{772E2F56-DCA5-7CC2-7EA4-80F904D8461A}|StoreMVC3\\StoreMVC3.csproj|solutionrelative:storemvc3\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{772E2F56-DCA5-7CC2-7EA4-80F904D8461A}|StoreMVC3\\StoreMVC3.csproj|c:\\users\\volub\\source\\repos\\storemvc3\\storemvc3\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{772E2F56-DCA5-7CC2-7EA4-80F904D8461A}|StoreMVC3\\StoreMVC3.csproj|solutionrelative:storemvc3\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{772E2F56-DCA5-7CC2-7EA4-80F904D8461A}|StoreMVC3\\StoreMVC3.csproj|c:\\users\\volub\\source\\repos\\storemvc3\\storemvc3\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{772E2F56-DCA5-7CC2-7EA4-80F904D8461A}|StoreMVC3\\StoreMVC3.csproj|solutionrelative:storemvc3\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{772E2F56-DCA5-7CC2-7EA4-80F904D8461A}|StoreMVC3\\StoreMVC3.csproj|c:\\users\\volub\\source\\repos\\storemvc3\\storemvc3\\controllers\\orderdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{772E2F56-DCA5-7CC2-7EA4-80F904D8461A}|StoreMVC3\\StoreMVC3.csproj|solutionrelative:storemvc3\\controllers\\orderdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\volub\\source\\repos\\StoreMVC3\\StoreMVC3\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "StoreMVC3\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\volub\\source\\repos\\StoreMVC3\\StoreMVC3\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "StoreMVC3\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAYwKcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T04:45:14.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\volub\\source\\repos\\StoreMVC3\\StoreMVC3\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "StoreMVC3\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\volub\\source\\repos\\StoreMVC3\\StoreMVC3\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "StoreMVC3\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAYwLsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T04:45:13.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderDetailsController.cs",
+              "DocumentMoniker": "C:\\Users\\volub\\source\\repos\\StoreMVC3\\StoreMVC3\\Controllers\\OrderDetailsController.cs",
+              "RelativeDocumentMoniker": "StoreMVC3\\Controllers\\OrderDetailsController.cs",
+              "ToolTip": "C:\\Users\\volub\\source\\repos\\StoreMVC3\\StoreMVC3\\Controllers\\OrderDetailsController.cs",
+              "RelativeToolTip": "StoreMVC3\\Controllers\\OrderDetailsController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwMoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T04:45:11.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\volub\\source\\repos\\StoreMVC3\\StoreMVC3\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "StoreMVC3\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\volub\\source\\repos\\StoreMVC3\\StoreMVC3\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "StoreMVC3\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAYwKgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T04:45:09.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\volub\\source\\repos\\StoreMVC3\\StoreMVC3\\Program.cs",
+              "RelativeDocumentMoniker": "StoreMVC3\\Program.cs",
+              "ToolTip": "C:\\Users\\volub\\source\\repos\\StoreMVC3\\StoreMVC3\\Program.cs",
+              "RelativeToolTip": "StoreMVC3\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwDMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T04:20:43.116Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
